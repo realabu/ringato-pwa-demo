@@ -20,7 +20,7 @@ rice_confidence: null
 rice_effort: null
 related_milestones: ["MF04","MF05","MF08"]
 created: "2026-11-03"
-updated: "2026-11-03"
+updated: "2026-12-19"
 origin: "Szabad szöveges fejlesztési ötlet – 2026-11-03"
 communication_angle: "Csak a neked érdekes települések Ringató-programjai, egy megjegyzett választással."
 ---
@@ -83,6 +83,17 @@ A családok a programlistában egyszer kiválaszthatják, melyik település fog
 ## Következő ellenőrzendő lépés
 
 A jelenlegi `/app/events` esemény-API és WordPress helyszín-/település mezőinek tényleges ellenőrzése; az A szűrési UX próbája 2–3 településsel és hiányos adatsorral; az aktív szűrő/ürítés/újranyitás kipróbálása. Megfelelőség esetén külön MVP-prioritás- és scope-jóváhagyás, majd React módosítás és kiadási tesztek.
+
+## Párhuzamos változatból megőrzött pontosítások (2026-12-19)
+
+A korábbi, tévedésből szintén IDEA-023 azonosítójú `IDEA-023-telepulesi-programszuro-preferencia.md` változatot a katalógus duplikált ID-ja miatt **ebbe az ötletlapba konszolidáltuk**. A felvetés eredeti szövege és mindkét változat háromlépcsős A/B/C javaslata azonos célt szolgált; az alábbi egyedi részletek fontosak és megőrzendők:
+
+- A WordPress eseményeknél az **online/helyszín nélküli**, illetve a **többhelyszínes** programoknak előre rögzített, felhasználó számára érthető szűrési szabály kell. Javasolt külön „Online / helyszín nélkül” lehetőség, nem önkényes eltüntetés.
+- **MF05 0.5.1** korábbi UX: programlista keresőmezők nélkül, dátumcsoportos listával készült. Az új településszűrő ezért tudatos, jóváhagyandó kiegészítés, nem automatikusan meglévő MVP-elvárás. A listanézet és a programrészlet URL-je változatlanul működik.
+- Közös eszközön és **fiókváltáskor** a lokális, megjegyzett szűrő nem tűnhet más fiók személyes preferenciájának. Világos „Összes település” alapállapot és gyors törlés szükséges; a fiókhoz mentett, több készülékes B megoldás szerveres jogosultságellenőrzéssel működjön.
+- A későbbi C változat régió-/helyszíncsoport- és opcionális távolságalapú ajánlója **külön** kutatandó, alapértelmezett GPS-engedélykérés nélkül. Az ügyfeleknek csak a publikus, ténylegesen foglalható Ringató-programok részhalmaza jelenhet meg, és a hiányos vagy megszűnt helyszínadat kezelendő.
+- A B fiókprefernciás változat önmagában **M (4–10 nap)** előzetes, alacsony bizonyosságú hipotézis volt a párhuzamos lapon; a frontmatter jelenlegi **S (1–3 nap)** mérete kizárólag az A változat egyszerű, eszközön megjegyzett szűrőjének feltételes sávja. Nem cseréljük fel e két eltérő scope becslését.
+- A kiegészítések nem módosítják a jóváhagyott MF05/MF08/D05 szabályokat. Az eredeti két forrás 2026-11-03-i azonos felvetés volt, nem két külön termékötlet.
 
 ## Kapcsolódás a fejlesztéshez
 
