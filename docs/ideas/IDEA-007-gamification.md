@@ -20,7 +20,7 @@ rice_confidence: null
 rice_effort: null
 related_milestones: ["MF06","MF07","MF08","MF11","MF13"]
 created: "2026-10-18"
-updated: "2026-10-19"
+updated: "2026-12-19"
 origin: "Szabad szöveges ötlet – 2026-10-18"
 communication_angle: "Rendszeresen járó családok elismerése – átlátható, önkéntes hűségjutalom"
 ---
@@ -33,6 +33,10 @@ communication_angle: "Rendszeresen járó családok elismerése – átlátható
 
 > azokat lenne érdemes jutalmazni kuponnal / gamificationnel akik sokat járnak hamar lejarjak a berletuket ezért a sorozatokat kene nézni.
 
+> egyébként... az egyik edzőteremben azzal ösztönözték az embereket az edzésre járásra, hogy aki egy év alatt a legtöbbször ment az a jövő évre ingyen bérletet kapott, meg aki lejárta az egész bérletét egy hónapba a következő havit kedvezménnyel kapta.
+>
+> és szerintem ez baromi menő, mert pont azt jutalmazza ha sokat mész és fejlődsz és hát kölcsönösen előnyös
+
 ## Megoldandó probléma
 
 A felfedezést ösztönözheti játékos visszajelzés, de a családok nyilvános versenyeztetése kockázatos. A 2026-10-19-i pontosítás célja nem az összesített lejátszások és kattintások versenyeztetése, hanem az **igazolt, rendszeres foglalkozáslátogatási sorozat** és a **rövid idő alatt felhasznált bérlet** elismerése. A bérlet szabály szerinti lejárata (D02) és a jutalomra jogosító gyors felhasználás két külön dolog: a bérlet lejárati idejét nem rövidítjük és nem írjuk át.
@@ -42,6 +46,14 @@ A felfedezést ösztönözheti játékos visszajelzés, de a családok nyilváno
 - **A – Privát részvételi sorozatok.** A család csak saját, igazolt foglalkozáslátogatásait látja: például egymást követő látogatott hetek, több sikeres alkalom egy időszakban. Nem versenyeztetünk más családokkal; szünet/betegség esetén a kihívás emberbarát szabályokkal újrakezdhető.
 - **B – Gyors bérletfelhasználás elismerése (ajánlott pilot).** Bérlet első érvényes beváltásától az utolsó felhasznált alkalomig mért időtartam; az adott bérlet szabályos összes alkalma a D03 szerint pontosan egyszer számíthat. Az admin állíthat be előzetesen egy objektív időablakot (például 8 alkalom 10 héten belül – **csak szemléltető küszöb, nem elfogadott szabály**), és kivételkezelést. Szerveroldali bérletforrás és check-in alapján, nem kézi frontend-számlálással.
 - **C – Virág által jóváhagyott kupon vagy jelvény.** A B feltételt teljesítő család kaphat egyszer használható, korlátozott érvényességű WooCommerce-kuponkódot vagy nem pénzbeli digitális jelvényt. A kedvezmény mértéke, jogosult termékköre, költségkerete és adminisztrációja külön üzleti döntés; nincs automatikus kuponkibocsátás a szabályok jóváhagyása előtt.
+
+**2026-12-19 – Edzőtermi mintára épülő üzleti kísérlet:**
+- Havi gyors bérletfelhasználás: aki az adott bérlet minden alkalmát egy előre meghatározott hónapos időablakban ténylegesen felhasználja, kedvezményt kaphat a következő bérletre. Például 10%, kizárólag szemléltetésként. Virág dönt a naptári hónap vagy gördülő időablak, kezdőpont, termékkör és kedvezmény szabályairól.
+- Éves hűségdíj: a legtöbb igazolt foglalkozáson részt vevő, önként jelentkező család a következő évre ingyenes éves bérletet vagy előre meghatározott egyenértékű alkalomkeretet kaphat. Előzetesen tisztázandó az éves termék létezése, holtverseny, jogosult foglalkozások, eltérő helyszíni kínálat és költségplafon. Nincs nyilvános gyermekranglista; az éves verseny opcionális, a családi részvételt és nem a gyermek fejlettségét méri. Betegen vagy túl gyakran járásra nem ösztönzünk.
+- Alternatív, nem versengő jutalmak: három aktív hónap, éves hűségévforduló, 10/25/50/100 igazolt alkalom. Minden küszöb csak példa.
+- Üzleti hipotézis: gyakoribb tényleges részvétel, gyorsabb újravásárlás és jobb megtartás mindkét félnek értéket teremthet. Nem bizonyított megtérülés: a pilotban mérjük a következő bérlet vásárlásáig eltelt időt, újravásárlási arányt, többletbevételt, kedvezményköltséget, kapacitást és fedezetet. A már egyébként is rendszeresen vásárlók kedvezménye önmagában nem többletbevétel.
+- IDEA-032 privát családi aktivitásnaplóban megjelenhet a saját jutalomhoz vezető haladás. Kézzel felvett foglalkozás, otthoni játék, apphasználat és daljelölés nem számít pénzértékű hűségjutalomhoz; csak hiteles, deduplikált check-in. A jelvények ettől függetlenek.
+- Első pilotként a minden jogosultnak járó következő-bérlet kedvezmény javasolt; az éves fődíj külön üzleti és jogi feltételek jóváhagyása után. A WordPress-adminban kezelhető szabályok és WooCommerce-kuponok javaslatok, nem elfogadott implementáció.
 
 ## Technikai hatás, előzetes hipotézis
 
